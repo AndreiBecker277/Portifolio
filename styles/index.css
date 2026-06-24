@@ -64,3 +64,48 @@ header {
 
 } 
 
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #0A0A0A;
+    width: 100vw;
+    height: 15vh;    
+
+}
+
+.perfil{
+    display: flex;
+    margin-right: 50px;
+    gap: 25px;
+}
+
+.github,.linkedin{
+    width: 50px;
+    height: 50px;
+}
+
+#direito {
+    color: #b4b4b4;
+    margin-left: 50px;
+}
+
+#githublink{
+    display: inline-block;
+    transition: transform 0.2 ease;
+}
+
+#githublink:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+#linkedinlink{
+    display: inline-block;
+    transition: transform 0.2 ease;
+}
+
+#linkedinlink:hover{
+     cursor: pointer;
+    transform: scale(1.1);
+}
