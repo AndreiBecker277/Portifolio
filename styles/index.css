@@ -1,9 +1,15 @@
+* {
+    font-family: "Inter" sans-serif;
+    font-weight: 400;
+}
+
 body {
     margin: 0;
     padding: 0;
     background: #0A0A0A;
     background: linear-gradient(39deg, rgba(10, 10, 10, 1) 80%,
-   rgba(74, 15, 19, 1) 100%, rgba(139, 38, 53, 1) 93%);
+            rgba(74, 15, 19, 1) 100%, rgba(139, 38, 53, 1) 93%);
+
 }
 
 header {
@@ -21,18 +27,20 @@ header {
 
     display: flex;
     justify-content: center;
-    align-items: top;    
-    gap: 30px;       
+    align-items: top;
+    gap: 30px;
     list-style-type: none;
 
 }
- .menu a {
+
+.menu a {
     display: inline-block;
     text-decoration: none;
-    color: #b4b4b4;    
+    color: #b4b4b4;
     transition: transform 0.2s ease;
     margin: 4px;
     position: relative;
+    font-family: "Inter" sans-serif;
 }
 
 .contato {
@@ -46,41 +54,43 @@ header {
     border-color: #8B1E1E;
     border-style: none;
     transition: transform 0.6s ease;
+    font-weight: 500;
 }
 
-.menu a:hover{
+.menu a:hover {
     cursor: pointer;
-    color: #EAEAEA;    
-    transform: scale(1.1);   
-   
+    color: #EAEAEA;
+    transform: scale(1.1);
+
 }
 
-.contato:hover{
+.contato:hover {
     cursor: pointer;
     transform: scale(1.1);
     border-radius: 25px;
     background-color: #581010;
     color: #b4b4b4;
 
-} 
+}
 
-footer{
+footer {
     display: flex;
     align-items: center;
     justify-content: space-between;
     background-color: #0A0A0A;
     width: 100vw;
-    height: 15vh;    
+    height: 10vh;
 
 }
 
-.perfil{
+.perfil {
     display: flex;
     margin-right: 50px;
     gap: 25px;
 }
 
-.github,.linkedin{
+.github,
+.linkedin {
     width: 50px;
     height: 50px;
 }
@@ -90,22 +100,22 @@ footer{
     margin-left: 50px;
 }
 
-#githublink{
+#githublink {
     display: inline-block;
     transition: transform 0.2 ease;
 }
 
-#githublink:hover{
+#githublink:hover {
     cursor: pointer;
     transform: scale(1.1);
 }
 
-#linkedinlink{
+#linkedinlink {
     display: inline-block;
     transition: transform 0.2 ease;
 }
 
-#linkedinlink:hover{
-     cursor: pointer;
+#linkedinlink:hover {
+    cursor: pointer;
     transform: scale(1.1);
 }
