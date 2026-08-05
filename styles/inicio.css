@@ -80,7 +80,7 @@
    top: -90px;
    color: #F5F5F5;
    font-size: medium;
-   letter-spacing: 2px;
+   
 
 }
 
@@ -89,6 +89,8 @@
    position: relative;
    left: 11px;
    top: -70px;
+   font-family: "Manrope" ,sans-serif;
+   font-weight: 700;
 }
 
 .card .icon-sobre {
@@ -227,7 +229,7 @@
    top: -90px;
    color: #F5F5F5;
    font-size: medium;
-   letter-spacing: 2px;
+   
 
 }
 
@@ -236,6 +238,8 @@
    position: relative;
    left: 11px;
    top: -70px;
+   font-family: "Manrope" ,sans-serif;
+   font-weight: 700;
 }
 
 .card-red .icon-pro {

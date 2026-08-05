@@ -3,14 +3,27 @@
     font-weight: 400;
 }
 
+html{
+    min-height: 100%;
+}
+
 body {
+    min-height: 100vh;
+
     margin: 0;
     padding: 0;
-    background: #0A0A0A;
-    background: linear-gradient(39deg, rgba(10, 10, 10, 1) 80%,
-            rgba(74, 15, 19, 1) 100%, rgba(139, 38, 53, 1) 93%);
+   
+    background: linear-gradient(
+        39deg,
+        #0A0A0A 78%,
+        #4A0F13 93%,
+        #8B2635 100%
+    );
 
+    
 }
+
+
 
 header {
     margin: 1px;
